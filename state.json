@@ -24,22 +24,22 @@
         "110": 17.2,
         "120": 14.52,
         "125": 19.53,
-        "150": 20.53,
+        "150": 19.34,
         "160": 19.3,
         "175": 26.31,
         "200": 24.3,
         "240": 29.01,
-        "250": 37.57,
+        "250": 37.59,
         "300": 36.21,
         "400": 48.7,
         "500": 60.52,
-        "550": 82.67,
+        "550": 82.68,
         "600": 72.76,
-        "650": 97.71,
-        "750": 100.48,
-        "900": 135.28,
+        "650": 97.72,
+        "750": 100.36,
+        "900": 135.31,
         "950": 142.8,
-        "1000": 123.53
+        "1000": 125.29
       },
       "fallo_previo": false,
       "nombre": "Steam Wallet Hong Kong",
@@ -85,7 +85,7 @@
         "950": "https://www.eneba.com/steam-gift-card-steam-gift-card-950-hkd-steam-key-hong-kong",
         "1000": "https://www.eneba.com/steam-gift-card-steam-wallet-gift-card-1000-hkd-steam-key-hong-kong"
       },
-      "actualizado": "2026-12-26 19:53 UTC",
+      "actualizado": "2026-12-26 23:20 UTC",
       "ultimo_resumen_semanal": 1797987488
     }
   },
