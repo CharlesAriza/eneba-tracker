@@ -1,45 +1,45 @@
 {
   "productos": {
     "steam-hk": {
-      "ultimo_resumen": 1798250373,
+      "ultimo_resumen": 1798343862,
       "precios": {
-        "100": 12.12,
+        "100": 12.15,
         "200": 24.3,
         "500": 60.52
       },
       "todas": {
         "5": 1.12,
-        "10": 2.66,
-        "15": 3.16,
-        "20": 4.12,
-        "25": 4.66,
-        "35": 7.23,
+        "10": 2.64,
+        "15": 3.15,
+        "20": 4.11,
+        "25": 4.65,
+        "35": 7.22,
         "40": 4.8,
-        "45": 8.12,
+        "45": 8.13,
         "50": 5.99,
         "60": 10.82,
         "70": 12.63,
         "80": 9.73,
-        "100": 12.12,
+        "100": 12.15,
         "110": 17.2,
         "120": 14.52,
-        "125": 19.53,
-        "150": 19.34,
-        "160": 19.3,
-        "175": 26.31,
+        "125": 19.54,
+        "150": 18.76,
+        "160": 19.32,
+        "175": 26.32,
         "200": 24.3,
         "240": 29.01,
-        "250": 37.59,
-        "300": 36.21,
+        "250": 37.6,
+        "300": 36.3,
         "400": 48.7,
         "500": 60.52,
-        "550": 82.68,
+        "550": 82.71,
         "600": 72.76,
-        "650": 97.72,
-        "750": 100.36,
-        "900": 135.31,
-        "950": 142.8,
-        "1000": 125.29
+        "650": 97.73,
+        "750": 100.26,
+        "900": 135.33,
+        "950": 142.85,
+        "1000": 129.78
       },
       "fallo_previo": false,
       "nombre": "Steam Wallet Hong Kong",
@@ -85,9 +85,19 @@
         "950": "https://www.eneba.com/steam-gift-card-steam-gift-card-950-hkd-steam-key-hong-kong",
         "1000": "https://www.eneba.com/steam-gift-card-steam-wallet-gift-card-1000-hkd-steam-key-hong-kong"
       },
-      "actualizado": "2026-12-26 23:20 UTC",
+      "actualizado": "2026-12-27 03:57 UTC",
       "ultimo_resumen_semanal": 1797987488
     }
   },
-  "pendientes": []
+  "pendientes": [
+    {
+      "t": 1798343862,
+      "local": "27/12 04:57",
+      "titulo": "Eneba: resumen 24h — Steam Wallet Hong Kong",
+      "cuerpo": "Steam Wallet Hong Kong\nVentana: 19.5 h, 5 muestras\n\n100 HKD: ahora 12.15 € | min 12.12 | max 12.15 | igual\n200 HKD: ahora 24.30 € | min 24.30 | max 24.30 | igual\n500 HKD: ahora 60.52 € | min 60.52 | max 60.52 | igual\n\nMejor tarjeta ahora mismo: 50 HKD — 8.35 HKD/€ (5.99 €)\n(32 denominaciones comparadas)\n\n⚠️ Precio orientativo (servidor en EE.UU.), verificar en Eneba antes de comprar.",
+      "prioridad": "default",
+      "tags": "bar_chart",
+      "url": "https://www.eneba.com/steam-gift-card-steam-wallet-gift-card-50-hkd-steam-key-hong-kong"
+    }
+  ]
 }
